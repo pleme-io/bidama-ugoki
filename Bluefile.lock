@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "bluefile_b3": "b3:c01c182086fab438d0b83d9539d8f4390f81d07994041add89b4b54a38839dd2",
+  "manifest": {
+    "schema": 1,
+    "name": "bidama-ugoki",
+    "version": "0.1.0",
+    "needs": {},
+    "when": "anytime",
+    "sources": {},
+    "packages": [
+      "bidamas"
+    ],
+    "runs": {},
+    "tools": [],
+    "checks": {
+      "heni-mutations": {
+        "file": "gen/heni-gate.b",
+        "inputs": [
+          "bidamas",
+          "heni"
+        ]
+      }
+    },
+    "apps": {},
+    "catalog": "bidamas/CATALOG.md",
+    "coverage": "gen/test-beside.b"
+  },
+  "sources": {}
+}
