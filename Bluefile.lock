@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "bluefile_b3": "b3:c01c182086fab438d0b83d9539d8f4390f81d07994041add89b4b54a38839dd2",
+  "bluefile_b3": "b3:448cc1a477bab7bdf89af890dfcafd04e846c01a373fff12ba24e25ffc4f3e5e",
   "manifest": {
     "schema": 1,
     "name": "bidama-ugoki",
@@ -19,7 +19,8 @@
         "inputs": [
           "bidamas",
           "heni"
-        ]
+        ],
+        "stage": "ci"
       }
     },
     "apps": {},
